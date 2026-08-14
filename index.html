@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script
+      src="https://kit.fontawesome.com/796d14eb85.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div
+      class="min-h-screen bg-[url('./assets/images/bg.webp')] bg-[length:100%_100%] bg-no-repeat"
+    >
+      <div
+        class="shadow-xl text-white flex flex-col md:flex-row lg:flex-row base:flex-row lg:justify-around md:justify-around"
+      >
+        <div class="mt-1">
+          <img
+            src="./assets/images/Ashoka_Chakra.svg.webp"
+            height="60"
+            width="60"
+            alt="logo"
+          />
+        </div>
+        <div>
+          <nav>
+            <ul
+              class="flex flex-col md:flex-row lg:flex-row gap-10 text-xl font-bold m-5 text-black"
+            >
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">History</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div>
+          <button
+            class="bg-gradient-to-r from-orange-500 to-green-700 text-white font-semibold px-6 py-3 m-2 rounded-lg"
+          >
+            15 AUGUST
+            <i class="fa-regular fa-calendar-days"></i>
+          </button>
+        </div>
+      </div>
+      <div class="ml-5 md:ml-10 lg:ml-15 mt-20 md:mt-25 lg:mt-30 mb-10 md:mb-15">
+        <h3 class="text-2xl font-bold">
+          <span class="text-orange-500">15</span>
+          <span class="text-green-700">AUGUST</span>
+          <span class="text-orange-500">2026</span>
+        </h3>
+        <h1 class="text-3xl md:text-4xl lg:text-6xl font-extrabold mt-4">
+          <span class="text-orange-500">HAPPY</span>
+          <span class="text-black">INDEPENDENCE</span>
+          <span class="text-green-700 leading-tight">DAY!</span>
+        </h1>
+        <p class="w-full max-w-[850px] pt-5 text-semibold mb-5">Today, we celebrate the spirit of freedom, unity, and courage that defines our incredible nation. Let us remember the sacrifices of our freedom fighters, honor the journey of our great country, and cherish the freedom we are privileged to enjoy. Together, let’s celebrate the pride of being Indian and continue to build a stronger, brighter, and more united India for generations to come.</p>
+      </div>
+      <div class="ml-5 md:ml-10 lg:ml-20 flex flex-col sm:flex-row gap-3">
+        <button class="bg-gradient-to-r from-orange-500 to-green-700 hover:scale-115 text-white font-bold text-xl px-6 py-3 sm:m-3 rounded-lg">Celebrate Freedom</button>
+        <button class="bg-transparent text-green-700  px-3 py-3 text-xl font-bold border-2 border-orange-400 rounded-lg sm:m-3">Our Legacy →</button>
+      </div>
+    </div>
+  </body>
+</html>
